@@ -12,7 +12,7 @@ export default function Footer() {
             <img
               src="/logonew.png"
               alt="Guildmaster Logo"
-              className="h-10 md:h-12 w-auto mb-4 object-contain block hover-trigger"
+              className="h-16 md:h-20 w-auto mb-6 object-contain block hover-trigger"
             />
             <p className="text-gold italic font-serif text-sm mb-6">art of the aircraft</p>
             <div className="text-white/60 text-[10px] font-sans space-y-2 uppercase tracking-[0.15em] leading-loose">

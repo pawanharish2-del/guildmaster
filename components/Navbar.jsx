@@ -28,7 +28,7 @@ export default function Navbar() {
   return (
     <>
       <nav
-        className="fixed top-0 left-0 w-full z-50 glass border-b-0 px-8 py-5 flex justify-between items-center"
+        className="fixed top-0 left-0 w-full z-50 glass border-b-0 px-6 md:px-8 py-3 md:py-4 flex justify-between items-center"
         id="navbar"
       >
         <Link href="/" className="hover-trigger flex items-center gap-4">
@@ -36,7 +36,7 @@ export default function Navbar() {
           <img
             src="/logonew.png"
             alt="Guildmaster Logo"
-            className="h-8 md:h-10 w-auto object-contain"
+            className="h-14 md:h-16 lg:h-20 w-auto object-contain"
           />
         </Link>
 

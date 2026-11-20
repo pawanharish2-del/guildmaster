@@ -45,7 +45,7 @@ export default function Preloader() {
         <img
           src="/logonew.png"
           alt="Guildmaster Logo"
-          className="h-12 md:h-16 w-auto opacity-100 mb-4"
+          className="h-20 md:h-28 w-auto opacity-100 mb-6"
           id="loader-text"
         />
       </div>
