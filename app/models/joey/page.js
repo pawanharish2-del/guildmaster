@@ -5,7 +5,7 @@ export const metadata = buildMetadata({
   description:
     'Looking to buy private aircraft in Jaipur? The Joey is a premium 2-seater carbon fiber aircraft with a Rotax 916 iS engine, perfect for local and regional flights.',
   path: '/models/joey',
-  image: '/images/aircraft-a-2.jpg',
+  image: '/images/joey-aircraft-studio.png',
 });
 
 const JOEY_SPECS = {
@@ -43,7 +43,7 @@ export default function JoeyPage() {
             description:
               'A 2-seat light aircraft engineered for precision and uncompromised performance, with state-of-the-art carbon fiber construction, a Rotax 916 iS engine and Garmin G3X Touch avionics.',
             path: '/joey',
-            image: '/images/aircraft-a-2.jpg',
+            image: '/images/joey-aircraft-studio.png',
             specs: JOEY_SPECS,
           })
         )}
@@ -92,13 +92,12 @@ export default function JoeyPage() {
             </div>
             <div className="order-1 lg:order-2">
               <div className="relative overflow-hidden rounded-sm group">
-                <div className="absolute inset-0 bg-gold/10 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] z-10 mix-blend-overlay" />
+                <div className="absolute inset-0 bg-gold/10 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] z-10 mix-blend-overlay pointer-events-none" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/aircraft-a-2.jpg"
-                  loading="lazy"
-                  className="w-full h-auto scale-110 group-hover:scale-100 transition-transform duration-1000 ease-out image-reveal-anim parallax-img"
-                  alt="Joey parked on executive runway during golden hour"
+                  src="/images/joey-aircraft-studio.png"
+                  className="w-full h-auto scale-100 group-hover:scale-[1.03] transition-transform duration-1000 ease-out image-reveal-anim"
+                  alt="Joey 2 seater golden-black private aircraft in studio"
                 />
               </div>
             </div>

@@ -95,10 +95,8 @@ export default function usePageAnimations() {
           .to('#preloader', { display: 'none', pointerEvents: 'none', duration: 0.3 });
 
         if (isHome) {
-          // Home hero: video scale-in, headline char reveal, image + buttons + scroll cue.
-          if (document.getElementById('hero-vid')) {
-            tl.fromTo('#hero-vid', { scale: 1.15 }, { scale: 1, duration: 2.5, ease: 'power3.out' }, '-=1');
-          }
+          // Home hero: headline char reveal, image + buttons + scroll cue.
+          // Keep #hero-vid at native 1:1 scale so 1080p playback stays crisp.
           if (firstChars.length) {
             tl.to(firstChars, { y: '0%', stagger: 0.05, duration: 1.2, ease: 'power4.out' }, '-=1');
           }
@@ -132,9 +130,6 @@ export default function usePageAnimations() {
           }
           if (document.querySelector('#hero-scroll')) {
             gsap.to('#hero-scroll', { opacity: 1, duration: 0.8, ease: 'power2.out' });
-          }
-          if (document.querySelector('#hero-vid')) {
-            gsap.fromTo('#hero-vid', { scale: 1.05 }, { scale: 1, duration: 1.2, ease: 'power3.out' });
           }
         }
       }

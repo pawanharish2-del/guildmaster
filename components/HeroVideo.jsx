@@ -1,15 +1,39 @@
 'use client';
 
+import { useEffect, useRef } from 'react';
+
 export default function HeroVideo() {
+  const videoRef = useRef(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.defaultMuted = true;
+    video.muted = true;
+    const playPromise = video.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {
+        // Autoplay blocked by browser policy; poster/fallback image stays visible.
+      });
+    }
+  }, []);
+
   return (
-    <iframe
+    <video
+      ref={videoRef}
       id="hero-vid"
-      className="absolute bottom-4 left-1/2 -translate-x-1/2 w-[100vw] h-[56.25vw] min-h-[110vh] min-w-[195vh] max-w-none pointer-events-none"
-      src="https://www.youtube.com/embed/Am4X4xwjk6o?autoplay=1&mute=1&loop=1&showinfo=0&rel=0&modestbranding=1&playsinline=1&disablekb=1&playlist=Am4X4xwjk6o&controls=0&iv_load_policy=3&cc_load_policy=0"
-      title="YouTube video player"
-      frameBorder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowFullScreen
-    />
+      className="w-full h-full object-cover object-center pointer-events-none"
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="auto"
+      poster="/images/hero-fleet-sunset.png"
+      disablePictureInPicture
+      controlsList="nodownload noplaybackrate"
+      aria-label="Guildmaster Aviation fleet showcase video"
+    >
+      <source src="/videos/guildmaster-showcase.mp4" type="video/mp4" />
+    </video>
   );
 }

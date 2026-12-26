@@ -22,11 +22,13 @@ export default async function HomePage() {
     // Database unreachable, proceed with fallback
   }
 
+  const DEFAULT_HERO_IMAGE = '/images/hero-fleet-sunset.png';
+
   // Fallback defaults
   if (!config) {
     config = {
-      heroBannerImage: '/images/afterheroimage.jpg',
-      fullWidthImage: '/images/afterheroimage.jpg',
+      heroBannerImage: DEFAULT_HERO_IMAGE,
+      fullWidthImage: DEFAULT_HERO_IMAGE,
       overviewHeading: 'Aircraft Overview',
       overviewSubheading: 'Explore Our Fleet',
       techHeading: 'Technology meets design',
@@ -59,25 +61,38 @@ export default async function HomePage() {
     };
   }
 
+  const isCustomImage = (url) =>
+    typeof url === 'string' &&
+    (url.startsWith('/uploads/') || url.startsWith('http://') || url.startsWith('https://'));
+
+  const heroBannerImage = isCustomImage(config.heroBannerImage)
+    ? config.heroBannerImage
+    : DEFAULT_HERO_IMAGE;
+
+  const fullWidthImage = isCustomImage(config.fullWidthImage)
+    ? config.fullWidthImage
+    : DEFAULT_HERO_IMAGE;
+
   return (
     <>
       {/* HERO */}
-      <section className="relative h-screen w-full flex items-center justify-center overflow-hidden">
+      <section className="relative h-screen w-full flex items-center justify-center overflow-hidden bg-bgBase">
         <ParticleCanvas id="webgl-canvas" />
         {/* Mobile Fallback Image (Shows if video autoplay is blocked) */}
         <Image
-          src={config.heroBannerImage || "/images/afterheroimage.jpg"}
-          alt="Guildmaster Hero"
+          src={heroBannerImage}
+          alt="Guildmaster golden-black 2 seater and 4 seater private aircraft fleet at sunset"
           fill
           priority
-          className="object-cover z-[-1] opacity-50"
+          className="object-cover object-center z-[-1]"
         />
 
-        <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none z-0">
+        <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none z-[1]">
           <HeroVideo />
         </div>
 
-        <div className="absolute inset-0 bg-luxury-gradient z-10" />
+        {/* Subtle top-edge scrim strictly behind the fixed navbar for link legibility */}
+        <div className="pointer-events-none absolute top-0 left-0 right-0 h-28 bg-gradient-to-b from-black/45 via-black/15 to-transparent z-10" />
 
 
 
@@ -90,15 +105,15 @@ export default async function HomePage() {
       </section>
 
       {/* FULL WIDTH IMAGE SECTION (4 SEATER) */}
-      <section className="w-full relative z-30 overflow-hidden border-t border-white/5">
-        <div className="w-full h-[50vh] md:h-[70vh] relative group">
+      <section className="w-full relative z-30 overflow-hidden border-t border-white/5 bg-bgBase">
+        <div className="w-full aspect-[16/9] sm:aspect-auto sm:h-[50vh] md:h-[70vh] relative group">
           <div className="absolute inset-0 bg-gold/10 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] z-10 mix-blend-overlay pointer-events-none" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={config.fullWidthImage || "/images/afterheroimage.jpg"}
+            src={fullWidthImage}
             loading="lazy"
-            className="w-full h-full object-cover parallax-img image-reveal-anim"
-            alt="Premium 4 Seater Aircraft Showcase"
+            className="w-full h-full object-cover object-[50%_42%] parallax-img image-reveal-anim"
+            alt="Guildmaster golden-black 2 seater and 4 seater private aircraft fleet at sunset"
           />
         </div>
       </section>
@@ -116,10 +131,10 @@ export default async function HomePage() {
               <div className="relative overflow-hidden aspect-[16/9] mb-6 rounded-sm">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/aircraft-a-2.jpg"
+                  src="/images/joey-aircraft-studio.png"
                   loading="lazy"
-                  alt="Joey parked on executive runway during golden hour"
-                  className="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700"
+                  alt="Joey 2 seater golden-black private aircraft in studio"
+                  className="w-full h-full object-cover object-center scale-100 group-hover:scale-[1.03] transition-transform duration-700"
                 />
               </div>
               <h3 className="font-serif text-2xl text-white mb-2">Joey</h3>
@@ -141,10 +156,10 @@ export default async function HomePage() {
               <div className="relative overflow-hidden aspect-[16/9] mb-6 rounded-sm">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/aircraft-a-4.jpg"
+                  src="/images/boon-aircraft-studio.png"
                   loading="lazy"
-                  alt="Boon parked on executive runway during golden hour"
-                  className="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700"
+                  alt="Boon 4 seater golden-black luxury aircraft in studio"
+                  className="w-full h-full object-cover object-center scale-100 group-hover:scale-[1.03] transition-transform duration-700"
                 />
               </div>
               <h3 className="font-serif text-2xl text-white mb-2">Boon</h3>

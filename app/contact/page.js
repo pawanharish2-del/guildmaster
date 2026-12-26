@@ -12,14 +12,14 @@ export default function ContactPage() {
     <>
       {/* HERO / CONTACT */}
       <section className="relative min-h-[60vh] md:min-h-[80vh] w-full flex items-center justify-center overflow-hidden bg-bgSec">
-        <div className="absolute inset-0 bg-luxury-gradient z-20" />
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/afterheroimage.jpg"
-          className="absolute inset-0 w-full h-full object-cover z-10 opacity-40 mix-blend-screen"
-          alt="Hero Background"
+          src="/images/hero-fleet-sunset.png"
+          className="absolute inset-0 w-full h-full object-cover object-[50%_42%] z-10 opacity-75"
+          alt="Guildmaster golden-black 2 seater and 4 seater aircraft fleet at sunset"
         />
-        <div className="relative z-20 max-w-4xl mx-auto px-6 text-center mt-20">
+        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/35 to-[#050505]/90 z-[15] pointer-events-none" />
+        <div className="relative z-20 max-w-4xl mx-auto px-6 text-center pt-28 md:pt-36 pb-12">
           <h1 className="font-serif text-5xl md:text-7xl split-text mb-6 text-white">Contact Us</h1>
           <p className="text-muted text-lg font-light mb-16 text-reveal">
             Want to make an inquiry or just have questions? We are here to help.

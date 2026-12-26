@@ -11,17 +11,19 @@ export default function CustomerPage() {
   return (
     <>
       {/* HERO */}
-      <section className="relative w-full flex items-center justify-center overflow-hidden border-b border-white/5 bg-bgSec">
-        <div className="absolute inset-0 bg-luxury-gradient z-20" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/afterheroimage.jpg"
-          className="absolute inset-0 w-full h-full object-cover z-10 opacity-40 mix-blend-screen"
-          alt="Hero Background"
-        />
-        <div className="relative z-20 text-center flex flex-col items-center pt-24 pb-12 md:pt-40 md:pb-24 px-6 w-full">
-          <h1 className="font-serif text-5xl md:text-7xl split-text mb-4 text-white">Our Customers</h1>
-          <h4 className="text-gold text-xs uppercase tracking-[0.3em] mb-12 text-reveal">Serving a wide range of industries</h4>
+      <section className="w-full bg-bgBase pt-20 md:pt-24 lg:pt-28 border-b border-white/5">
+        <div className="relative w-full aspect-[16/9] min-h-[240px] max-h-[78vh] flex items-center justify-center overflow-hidden bg-bgSec">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/hero-fleet-sunset.png"
+            className="absolute inset-0 w-full h-full object-cover object-[50%_42%]"
+            alt="Guildmaster golden-black 2 seater and 4 seater aircraft fleet at sunset"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/30 to-[#050505]/85 z-10 pointer-events-none" />
+          <div className="relative z-20 text-center flex flex-col items-center px-6 py-8 w-full">
+            <h1 className="font-serif text-5xl md:text-7xl split-text mb-4 text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.85)]">Our Customers</h1>
+            <h4 className="text-gold text-xs uppercase tracking-[0.3em] text-reveal drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">Serving a wide range of industries</h4>
+          </div>
         </div>
       </section>
 

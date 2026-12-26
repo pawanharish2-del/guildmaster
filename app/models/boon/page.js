@@ -5,7 +5,7 @@ export const metadata = buildMetadata({
   description:
     'Want to buy a 4 seater plane in Jaipur? The Boon is a premium cross-country aircraft with a Continental CD-300 engine and luxurious group travel cabin.',
   path: '/models/boon',
-  image: '/images/aircraft-a-4.jpg',
+  image: '/images/boon-aircraft-studio.png',
 });
 
 const BOON_SPECS = {
@@ -43,7 +43,7 @@ export default function BoonPage() {
             description:
               'A 4-seat light aircraft balancing space and speed, with revolutionary carbon fiber construction, a Continental CD-300 engine and Garmin G1000 NXi avionics.',
             path: '/boon',
-            image: '/images/aircraft-a-4.jpg',
+            image: '/images/boon-aircraft-studio.png',
             specs: BOON_SPECS,
           })
         )}
@@ -92,13 +92,12 @@ export default function BoonPage() {
             </div>
             <div className="order-1 lg:order-2">
               <div className="relative overflow-hidden rounded-sm group">
-                <div className="absolute inset-0 bg-gold/10 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] z-10 mix-blend-overlay" />
+                <div className="absolute inset-0 bg-gold/10 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] z-10 mix-blend-overlay pointer-events-none" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/aircraft-a-4.jpg"
-                  loading="lazy"
-                  className="w-full h-auto scale-110 group-hover:scale-100 transition-transform duration-1000 ease-out image-reveal-anim parallax-img"
-                  alt="Boon parked on executive runway during golden hour"
+                  src="/images/boon-aircraft-studio.png"
+                  className="w-full h-auto scale-100 group-hover:scale-[1.03] transition-transform duration-1000 ease-out image-reveal-anim"
+                  alt="Boon 4 seater golden-black luxury aircraft in studio"
                 />
               </div>
             </div>

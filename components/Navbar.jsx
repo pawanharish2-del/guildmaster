@@ -57,9 +57,9 @@ export default function Navbar() {
                 <div className="relative overflow-hidden rounded-sm">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src="/images/aircraft-a-2.jpg"
-                    alt="Joey"
-                    className="w-full h-auto scale-105 group-hover/card:scale-100 transition-transform duration-500"
+                    src="/images/joey-aircraft-studio.png"
+                    alt="Joey 2 seater golden-black private aircraft in studio"
+                    className="w-full h-auto scale-100 group-hover/card:scale-[1.03] transition-transform duration-500"
                   />
                 </div>
                 <span className="text-gold text-[10px] tracking-widest uppercase">Joey</span>
@@ -69,9 +69,9 @@ export default function Navbar() {
                 <div className="relative overflow-hidden rounded-sm">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src="/images/aircraft-a-4.jpg"
-                    alt="Boon"
-                    className="w-full h-auto scale-105 group-hover/card:scale-100 transition-transform duration-500"
+                    src="/images/boon-aircraft-studio.png"
+                    alt="Boon 4 seater golden-black luxury aircraft in studio"
+                    className="w-full h-auto scale-100 group-hover/card:scale-[1.03] transition-transform duration-500"
                   />
                 </div>
                 <span className="text-gold text-[10px] tracking-widest uppercase">Boon</span>

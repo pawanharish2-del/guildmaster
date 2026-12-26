@@ -16,8 +16,8 @@ export async function GET() {
     if (!config) {
       config = await Homepage.create({
         singletonId: 'homepage_config',
-        heroBannerImage: '/images/afterheroimage.jpg',
-        fullWidthImage: '/images/afterheroimage.jpg',
+        heroBannerImage: '/images/hero-fleet-sunset.png',
+        fullWidthImage: '/images/hero-fleet-sunset.png',
         overviewHeading: 'Aircraft Overview',
         overviewSubheading: 'Explore Our Fleet',
         techHeading: 'Technology meets design',

@@ -60,13 +60,13 @@ export default function ModelsPage() {
             </div>
             <div className="order-1 lg:order-2">
               <div className="relative overflow-hidden rounded-sm group">
-                <div className="absolute inset-0 bg-gold/10 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] z-10 mix-blend-overlay" />
+                <div className="absolute inset-0 bg-gold/10 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] z-10 mix-blend-overlay pointer-events-none" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/aircraft-a-2.jpg"
+                  src="/images/joey-aircraft-studio.png"
                   loading="lazy"
-                  className="w-full h-auto scale-110 group-hover:scale-100 transition-transform duration-1000 ease-out image-reveal-anim parallax-img"
-                  alt="Joey parked on executive runway during golden hour"
+                  className="w-full h-auto scale-100 group-hover:scale-[1.03] transition-transform duration-1000 ease-out image-reveal-anim"
+                  alt="Joey 2 seater golden-black private aircraft in studio"
                 />
               </div>
             </div>
@@ -116,13 +116,13 @@ export default function ModelsPage() {
             </div>
             <div className="order-1 lg:order-2">
               <div className="relative overflow-hidden rounded-sm group">
-                <div className="absolute inset-0 bg-gold/10 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] z-10 mix-blend-overlay" />
+                <div className="absolute inset-0 bg-gold/10 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] z-10 mix-blend-overlay pointer-events-none" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/aircraft-a-4.jpg"
+                  src="/images/boon-aircraft-studio.png"
                   loading="lazy"
-                  className="w-full h-auto scale-110 group-hover:scale-100 transition-transform duration-1000 ease-out image-reveal-anim parallax-img"
-                  alt="Boon parked on executive runway during golden hour"
+                  className="w-full h-auto scale-100 group-hover:scale-[1.03] transition-transform duration-1000 ease-out image-reveal-anim"
+                  alt="Boon 4 seater golden-black luxury aircraft in studio"
                 />
               </div>
             </div>
